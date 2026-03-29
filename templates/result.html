@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detection Result</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right, #1c1c1c, #2c3e50);
+            color: white;
+            text-align: center;
+        }
+
+        .container {
+            margin-top: 40px;
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        .card {
+            background: white;
+            color: black;
+            padding: 25px;
+            border-radius: 12px;
+            width: 420px;
+            margin: auto;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        img {
+            width: 300px;
+            margin-top: 15px;
+            border-radius: 10px;
+        }
+
+        .result {
+            font-size: 22px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .confidence {
+            font-size: 18px;
+            color: #2c5364;
+            margin-top: 5px;
+        }
+
+        .btn {
+            margin-top: 20px;
+            display: inline-block;
+            padding: 10px 20px;
+            background: #2c5364;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+        }
+
+        .btn:hover {
+            background: #1c3b4d;
+        }
+    </style>
+</head>
+<body style="text-align:center; font-family:Arial;">
+
+    <h1>Prediction Result</h1>
+
+    <img src="{{ image }}" width="300"><br><br>
+
+    <h2>{{ result }}</h2>
+    <h3>Confidence: {{ confidence }}%</h3>
+
+    <br>
+    <a href="/" style="color: white;">Try Another Image</a>
+
+</body>
+</html>
